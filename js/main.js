@@ -2,8 +2,8 @@
 const TOKEN_NAME = 'Bitcoiner';
 const TICKER = '$BITCOINER';
 const CHAIN = 'Ethereum';
-const CONTRACT_ADDRESS = 'TBA'; // empty -> "Coming soon". When set: Buy -> Uniswap, Dexscreener chart button appears.
-const BUY_URL = 'https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=TBA';          // optional override; when empty and CA is set, the Uniswap link below is used
+const CONTRACT_ADDRESS = '0x5dfd81f13ed0c2d589ff90c842e4e34319615749'; // empty -> "Coming soon". When set: Buy -> Uniswap, Dexscreener chart button appears.
+const BUY_URL = 'https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0x5dfd81f13ed0c2d589ff90c842e4e34319615749';          // optional override; when empty and CA is set, the Uniswap link below is used
 const X_URL = 'https://x.com/Bitcoiner_meme';            // empty -> X buttons are dimmed as "Coming soon"
 
 const UNISWAP_FOR = (ca) => `https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=${ca}`;
